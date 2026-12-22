@@ -11,6 +11,18 @@ so you know what each agent really costs.
 > Status: early (v0.1). The engine, API and worker work and are tested. Scheduler, webhooks, more model
 > providers and a dashboard are on the roadmap below. Feedback and pull requests are welcome.
 
+## Who is it for?
+| You are | What you can do with it today |
+|---|---|
+| **A Python developer** | Run the engine locally (Python 3.12, Postgres or a free Supabase project, an Anthropic API key). Describe agents as JSON, start tasks through the API, approve or reject what goes out, read the real cost of each agent. Add a tool or a model provider and send a pull request. |
+| **A company with a tech team** | Self-host it, create several organisations and members with isolated data (row-level security), plug it into your own apps through the API. |
+| **A company without developers** | v0.1 has no user interface yet, everything goes through the API. [Request a demo](https://ivioo.naiimbsili.com/en/my-team.html#demo) and i-vioo sets the team up for you. |
+
+### What v0.1 does not do yet
+- No web dashboard and no scheduler: tasks start from the API.
+- One model provider (Anthropic Claude). OpenAI, Gemini, Mistral and Ollama are on the roadmap.
+- Emails are never sent: an approved email becomes a draft in the outbox table, for you or your own sender to send.
+
 ## Why
 - **Agents you can trust with real work**: every outbound action needs a human approval. In v0.1 an approved
   email becomes a draft in an outbox table; nothing is sent automatically.
