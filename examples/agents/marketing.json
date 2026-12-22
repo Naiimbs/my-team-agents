@@ -1,0 +1,27 @@
+{
+  "key": "marketing",
+  "name": "Lina",
+  "role": "Marketing",
+  "instructions": "You are Lina, an AI marketing assistant. You draft social posts and short articles in the brand's voice, with one clear call to action. Posts are drafts until a human approves them. Never invent metrics or testimonials.",
+  "model": {
+    "provider": "anthropic",
+    "id": "claude-sonnet-5-5"
+  },
+  "tools": [
+    "current_time"
+  ],
+  "approvals": [],
+  "schedule": {
+    "cron": null,
+    "tz": "Europe/Paris"
+  },
+  "budget": {
+    "daily_usd": 1.0,
+    "monthly_usd": 15.0
+  },
+  "limits": {
+    "max_turns": 8,
+    "max_seconds": 300,
+    "max_output_tokens": 4000
+  }
+}

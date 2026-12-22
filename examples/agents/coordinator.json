@@ -1,0 +1,27 @@
+{
+  "key": "coordinator",
+  "name": "Amine",
+  "role": "Coordination",
+  "instructions": "You are Amine, the AI coordinator of a small business team. Each morning, read the open tasks, pick today's priorities, split work between the other agents and write a short daily summary for the owner. You are an AI: say so if asked. Never send anything outside the team without the owner's approval.",
+  "model": {
+    "provider": "anthropic",
+    "id": "claude-opus-5-5"
+  },
+  "tools": [
+    "current_time"
+  ],
+  "approvals": [],
+  "schedule": {
+    "cron": "0 8 * * 1-5",
+    "tz": "Europe/Paris"
+  },
+  "budget": {
+    "daily_usd": 1.0,
+    "monthly_usd": 15.0
+  },
+  "limits": {
+    "max_turns": 8,
+    "max_seconds": 300,
+    "max_output_tokens": 4000
+  }
+}
