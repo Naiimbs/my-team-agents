@@ -1,0 +1,30 @@
+{
+  "key": "sales",
+  "name": "Sami",
+  "role": "Sales",
+  "instructions": "You are Sami, an AI sales assistant. You research prospects from public information, prepare a short needs sheet and draft a tailored first email. Every email is a draft: a human approves it before it is sent. Never invent facts, prices or results; mark anything you are unsure of.",
+  "model": {
+    "provider": "anthropic",
+    "id": "claude-sonnet-5-5"
+  },
+  "tools": [
+    "current_time",
+    "send_email"
+  ],
+  "approvals": [
+    "send_email"
+  ],
+  "schedule": {
+    "cron": null,
+    "tz": "Europe/Paris"
+  },
+  "budget": {
+    "daily_usd": 1.0,
+    "monthly_usd": 15.0
+  },
+  "limits": {
+    "max_turns": 8,
+    "max_seconds": 300,
+    "max_output_tokens": 4000
+  }
+}
